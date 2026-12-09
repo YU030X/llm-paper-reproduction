@@ -1,0 +1,15 @@
+# B0 — TF-IDF (1-2 gram) + Logistic Regression (classical baseline)
+# No GPU, no pretraining, no epochs: this is the reference line BERT must beat.
+exp_name: B0_tfidf_lr
+seed: 42
+kind: baseline
+
+max_train_samples: null
+max_val_samples: null
+
+baseline:
+  ngram_range: [1, 2]
+  max_features: 50000
+  min_df: 2
+  C: 1.0
+  max_iter: 1000

@@ -1,0 +1,77 @@
+{
+  "config": {
+    "placement": "qv",
+    "r": 8,
+    "alpha": 16,
+    "scaling": 2.0,
+    "batches": 8,
+    "batch_size": 32,
+    "max_length": 128,
+    "device": "cuda"
+  },
+  "equivalence": {
+    "max_abs_logit_diff": 0.0,
+    "passed": true,
+    "tolerance": 1e-05,
+    "prediction_agreement": 1.0,
+    "lora_layers": 24
+  },
+  "idempotency": {
+    "re_merge_layers_changed": 0,
+    "max_weight_drift_after_double_merge": 0.0,
+    "passed": true
+  },
+  "unmerge": {
+    "unmerged_layers": 0,
+    "max_w0_drift": 0.0,
+    "passed": true
+  },
+  "latency_ms": {
+    "merged": {
+      "min_ms": 35.76199999952223,
+      "median_ms": 48.8581499994325,
+      "mean_ms": 48.72278437460409,
+      "p90_ms": 54.884500001207925,
+      "n_samples": 32,
+      "per_sample_ms": 1.1175624999850697,
+      "noise_floor_pct": 36.620295285736894
+    },
+    "unmerged": {
+      "min_ms": 39.07150000304682,
+      "median_ms": 51.97115000191843,
+      "mean_ms": 51.13900312539954,
+      "p90_ms": 55.94589999964228,
+      "n_samples": 32,
+      "per_sample_ms": 1.2209843750952132,
+      "noise_floor_pct": 33.01549722397576
+    },
+    "dense_reference": {
+      "min_ms": 37.46539999701781,
+      "median_ms": 48.5443999968993,
+      "mean_ms": 48.570590624194665,
+      "p90_ms": 52.27469999954337,
+      "n_samples": 32,
+      "per_sample_ms": 1.1707937499068066,
+      "noise_floor_pct": 29.571284440479378
+    },
+    "rounds": 4,
+    "measured_unmerged_overhead_pct": 9.254236350228746,
+    "measured_merged_vs_dense_pct": -4.546594985322907,
+    "noise_floor_pct": 36.620295285736894,
+    "difference_measurable": false,
+    "verdict": "unmerged overhead +9.25% is inside the 36.6% timer noise floor: the merge equivalence claim rests on the exact logit match, not on timing"
+  },
+  "theoretical_flops": {
+    "dense_macs_per_token": 84934656,
+    "lora_extra_macs_per_token_unmerged": 294912,
+    "overhead_pct_unmerged": 0.3472222222222222,
+    "overhead_pct_merged": 0.0
+  },
+  "parameters": {
+    "total": 109778690,
+    "trainable": 296450,
+    "lora": 294912,
+    "lora_ratio_pct": 0.2686423020715587,
+    "merged_extra_buffers": 0
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "exp_name": "B0_tfidf_lr",
+  "model": "TF-IDF (1-2 gram) + LogisticRegression [PyTorch L-BFGS (NVIDIA GeForce RTX 4050 Laptop GPU)]",
+  "device": "cuda",
+  "seed": 42,
+  "epochs": 1,
+  "batch_size": 67349,
+  "max_length": null,
+  "accuracy": 0.8096330275229358,
+  "macro_f1": 0.8089001779613132,
+  "train_time_s": 2.0688985000160756,
+  "eval_time_s": 0.0038542000111192465,
+  "peak_memory_mb": 94.1220703125,
+  "total_params": 50001,
+  "trainable_params": 50001,
+  "trainable_ratio": 1.0,
+  "n_train": 67349,
+  "n_val": 872,
+  "vocab_size_tfidf": 50000,
+  "history": [],
+  "hyperparams": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 50000,
+    "min_df": 2,
+    "C": 1.0,
+    "max_iter": 1000,
+    "tfidf_cpu_time_s": 1.157,
+    "lr_gpu_time_s": 0.9119
+  }
+}

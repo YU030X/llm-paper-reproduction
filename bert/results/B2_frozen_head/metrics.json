@@ -1,0 +1,47 @@
+{
+  "exp_name": "B2_frozen_head",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.432755,
+      "train_accuracy": 0.803234,
+      "lr_start": 5e-06,
+      "lr_end": 0.000709,
+      "epoch_time_s": 72.183646,
+      "val_accuracy": 0.849771,
+      "val_macro_f1": 0.849255,
+      "val_loss": 0.337604,
+      "val_pred_pos_rate": 0.549312,
+      "val_eval_time_s": 0.785154,
+      "val_n_samples": 872.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.389076,
+      "train_accuracy": 0.830584,
+      "lr_start": 0.000709,
+      "lr_end": 0.000355,
+      "epoch_time_s": 56.820765,
+      "val_accuracy": 0.849771,
+      "val_macro_f1": 0.849333,
+      "val_loss": 0.332204,
+      "val_pred_pos_rate": 0.544725,
+      "val_eval_time_s": 0.531559,
+      "val_n_samples": 872.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.384868,
+      "train_accuracy": 0.832143,
+      "lr_start": 0.000354,
+      "lr_end": 0.0,
+      "epoch_time_s": 56.468187,
+      "val_accuracy": 0.858945,
+      "val_macro_f1": 0.858717,
+      "val_loss": 0.322461,
+      "val_pred_pos_rate": 0.530963,
+      "val_eval_time_s": 0.537338,
+      "val_n_samples": 872.0
+    }
+  ]
+}

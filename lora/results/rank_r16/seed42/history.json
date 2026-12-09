@@ -1,0 +1,116 @@
+{
+  "mode": "lora",
+  "placement": "qv",
+  "r": 16,
+  "alpha": 32.0,
+  "scaling": 2.0,
+  "init_mode": "b_zero",
+  "n_injected": 24,
+  "params": {
+    "total": 110073602,
+    "trainable": 591362,
+    "lora": 589824,
+    "frozen": 109482240,
+    "lora_ratio": 0.005358450975375549,
+    "trainable_ratio": 0.005372423444451286,
+    "lora_vs_trainable_ratio": 0.9973992241638793
+  },
+  "train_config": {
+    "epochs": 3,
+    "lr": 0.0002,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "grad_clip": 1.0,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_length": 128,
+    "seed": 42,
+    "scheduler": "linear",
+    "log_every": 200,
+    "grad_log_steps": 2,
+    "max_train_samples": null,
+    "max_eval_samples": null
+  },
+  "best_epoch": 3,
+  "best_val": {
+    "accuracy": 0.908256880733945,
+    "macro_f1": 0.9081331647703329,
+    "f1_negative": 0.9047619047619048,
+    "f1_positive": 0.911504424778761,
+    "n_samples": 436,
+    "loss": 0.2788361321602549
+  },
+  "test": {
+    "accuracy": 0.9357798165137615,
+    "macro_f1": 0.9357135334386519,
+    "f1_negative": 0.933649289099526,
+    "f1_positive": 0.9377777777777778,
+    "n_samples": 436,
+    "loss": 0.20965130840029036
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.2874648250356281,
+      "train_accuracy": 0.8705548708963756,
+      "val_loss": 0.2393934428691864,
+      "val_accuracy": 0.9013761467889908,
+      "val_macro_f1": 0.9011468192243811,
+      "lr": 0.0001418224692605693,
+      "epoch_sec": 109.70901212980971
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.19059565094500922,
+      "train_accuracy": 0.9253737991655407,
+      "val_loss": 0.2508487988795553,
+      "val_accuracy": 0.9059633027522935,
+      "val_macro_f1": 0.905903408343203,
+      "lr": 7.091123463028466e-05,
+      "epoch_sec": 113.76820621686056
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1626660731335717,
+      "train_accuracy": 0.9383361297123937,
+      "val_loss": 0.2788361321602549,
+      "val_accuracy": 0.908256880733945,
+      "val_macro_f1": 0.9081331647703329,
+      "lr": 0.0,
+      "epoch_sec": 111.56076239096001
+    }
+  ],
+  "grad_log": [
+    {
+      "epoch": 1,
+      "step": 0,
+      "loss": 0.6768397092819214,
+      "grad_norm_total": 0.977305523236161,
+      "grad_norm_A": 0.0,
+      "grad_norm_B": 0.08897146273860966,
+      "grad_norm_head": 0.9732472268473508,
+      "A_is_zero": true,
+      "B_is_zero": false
+    },
+    {
+      "epoch": 1,
+      "step": 1,
+      "loss": 0.712985634803772,
+      "grad_norm_total": 0.9145433639590363,
+      "grad_norm_A": 9.813402612549288e-06,
+      "grad_norm_B": 0.09833996189823223,
+      "grad_norm_head": 0.909240791187385,
+      "A_is_zero": false,
+      "B_is_zero": false
+    }
+  ],
+  "train_time_sec": 335.44234808092006,
+  "peak_vram_mb": 1615.2685546875,
+  "total_steps": 6315,
+  "device": "cuda",
+  "adapter_kb": 2320.7685546875,
+  "adapter_path": "/public/home/yu030x/fuxian/03-lora/results/rank_r16/seed42/adapter.pt",
+  "experiment": "rank_r16/seed42",
+  "group": "rank",
+  "preset": null
+}

@@ -1,0 +1,20 @@
+# Ablation 4 — adapter initialisation. rank pinned at r=8 on Q+V.
+#
+# b_zero      : A ~ Kaiming-uniform, B = 0   (paper default: delta W = 0 at step 0)
+# a_zero      : A = 0, B ~ Kaiming-uniform   (mirror image; tests whether the
+#                                             gradient asymmetry matters)
+# both_random : A, B random                  (non-zero initial perturbation of W0)
+#
+# The trainer records grad_norm_A / grad_norm_B for the first `grad_log_steps` steps,
+# which is where the mechanism shows up (answer to open question 3).
+group: init
+description: "B=0 vs A=0 vs both-random initialisation"
+
+experiments:
+  - {name: init_b_zero,      model: {mode: lora, placement: qv, r: 8, alpha: 16, init_mode: b_zero}}
+  - {name: init_a_zero,      model: {mode: lora, placement: qv, r: 8, alpha: 16, init_mode: a_zero}}
+  - {name: init_both_random, model: {mode: lora, placement: qv, r: 8, alpha: 16, init_mode: both_random}}
+
+train:
+  epochs: 3
+  grad_log_steps: 5     # capture a few steps so the A-grad "turning on" is visible

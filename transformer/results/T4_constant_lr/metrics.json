@@ -1,0 +1,489 @@
+{
+  "summary": {
+    "exp_name": "T4_constant_lr",
+    "config": {
+      "exp_name": "T4_constant_lr",
+      "seed": 42,
+      "device": "cuda",
+      "batch_size": 128,
+      "min_freq": 2,
+      "max_vocab": null,
+      "max_len": 100,
+      "train_subset": null,
+      "val_subset": null,
+      "epochs": 12,
+      "base_lr": 0.00442,
+      "warmup_steps": 400,
+      "lr_schedule": "constant",
+      "label_smoothing": 0.1,
+      "grad_clip": 1.0,
+      "log_every": 100,
+      "max_decode_len": 64,
+      "eval_shuffled_src": false,
+      "arch": {
+        "d_model": 128,
+        "n_heads": 4,
+        "n_layers": 2,
+        "d_ff": 512,
+        "dropout": 0.1,
+        "max_len": 512,
+        "use_scale": true,
+        "use_pos_encoding": true,
+        "use_residual": true
+      }
+    },
+    "resolved_arch": {
+      "d_model": 128,
+      "n_heads": 4,
+      "n_layers": 2,
+      "d_ff": 512,
+      "dropout": 0.1,
+      "max_len": 512,
+      "use_scale": true,
+      "use_pos_encoding": true,
+      "use_residual": true,
+      "src_vocab_size": 5898,
+      "tgt_vocab_size": 7882,
+      "pad_idx": 0
+    },
+    "data": {
+      "train_size": 29000,
+      "val_size": 1014,
+      "src_vocab_size": 5898,
+      "tgt_vocab_size": 7882
+    },
+    "trainable_params": 3706826,
+    "device": "cuda",
+    "gpu_name": "BW",
+    "total_time_sec": 157.12451089499518,
+    "epoch_time_mean": 13.093709241249599,
+    "peak_vram_mb": 1116.994140625,
+    "best_val_bleu": 1.959520311691762,
+    "best_val_bleu_shuffled_src": null,
+    "best_epoch": 12,
+    "final_val_loss": 4.409867600027439,
+    "final_train_loss": 4.480678708434075
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 6.129234689862707,
+      "train_grad_norm_mean": 0.5034572046233694,
+      "train_grad_norm_max": 19.1458683013916,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 5.880381598008418,
+      "val_bleu": 0.0027831025021826123,
+      "epoch_time": 15.005039614159614,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein ein",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 2,
+      "train_loss": 5.635191276697397,
+      "train_grad_norm_mean": 0.627026752622117,
+      "train_grad_norm_max": 32.60838317871094,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 5.272792816432176,
+      "val_bleu": 0.667647576902241,
+      "epoch_time": 12.012249588035047,
+      "peak_vram_mb": 1116.5732421875,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "ein mann in in in in in in einem .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in in in in in in einem .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein mann in in in in in in einem .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "ein mann in in in in in in einem .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in in in in in in einem .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "train_loss": 5.185878229682501,
+      "train_grad_norm_mean": 0.4237500675974438,
+      "train_grad_norm_max": 7.940914154052734,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 5.040465520166718,
+      "val_bleu": 0.3693391017686363,
+      "epoch_time": 11.870629385113716,
+      "peak_vram_mb": 1116.5732421875,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd in einem blauen hemd einem blauen hemd in einem",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd in einem blauen hemd einem blauen hemd in einem",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd in einem blauen hemd einem blauen hemd in einem",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd in einem blauen hemd einem blauen hemd in einem",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd einem blauen hemd in einem blauen hemd einem blauen hemd in einem",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 4,
+      "train_loss": 5.032011827729361,
+      "train_grad_norm_mean": 0.5237685977624902,
+      "train_grad_norm_max": 7.181408405303955,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 4.903166295887095,
+      "val_bleu": 0.36975248942965216,
+      "epoch_time": 12.144546299008653,
+      "peak_vram_mb": 1116.5732421875,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 5,
+      "train_loss": 4.917442782806537,
+      "train_grad_norm_mean": 0.45807030449092123,
+      "train_grad_norm_max": 2.9428794384002686,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 4.811426766454646,
+      "val_bleu": 0.4607141909351873,
+      "epoch_time": 12.269206675002351,
+      "peak_vram_mb": 1116.5732421875,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "ein mann in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem roten hemd in einem",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein mann mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "ein mann in einem roten spielen .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem roten hemd mit einem",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 6,
+      "train_loss": 4.818623991555723,
+      "train_grad_norm_mean": 0.5544174331925514,
+      "train_grad_norm_max": 5.3294196128845215,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 4.6773288685621415,
+      "val_bleu": 1.1528581386535868,
+      "epoch_time": 12.239544632844627,
+      "peak_vram_mb": 1116.5732421875,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "zwei personen gehen auf einem .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd spielt auf einem .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "ein mädchen in einem , die auf einem .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd spielt auf einem .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 7,
+      "train_loss": 4.726038803830156,
+      "train_grad_norm_mean": 0.7224665685897357,
+      "train_grad_norm_max": 6.078174114227295,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 4.623521418647429,
+      "val_bleu": 1.0069866951117166,
+      "epoch_time": 12.632508547976613,
+      "peak_vram_mb": 1116.994140625,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "ein kind in einem , die auf einem .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann mit einem blauen hemd steht auf einem .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein junge in einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer stehen auf einem .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einem blauen hemd steht auf einem .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 8,
+      "train_loss": 4.665231868756236,
+      "train_grad_norm_mean": 0.8422921994446658,
+      "train_grad_norm_max": 10.395150184631348,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 4.572417198923837,
+      "val_bleu": 1.280659536747315,
+      "epoch_time": 19.76185470004566,
+      "peak_vram_mb": 1116.994140625,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "ein hund rennt auf einem .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd steht auf einem .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein mädchen in einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "ein hund rennt auf einem .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem blauen hemd in einem",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 9,
+      "train_loss": 4.607994940455331,
+      "train_grad_norm_mean": 0.9006504983628899,
+      "train_grad_norm_max": 10.999226570129395,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 4.523679426716492,
+      "val_bleu": 1.7496006649204636,
+      "epoch_time": 12.297440593130887,
+      "peak_vram_mb": 1116.994140625,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "zwei frauen in einem .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd steht auf einem .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau in einem weißen oberteil und mit einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und einem weißen oberteil und",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer spielen auf einem tisch .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd steht auf einem .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 10,
+      "train_loss": 4.561999759766937,
+      "train_grad_norm_mean": 1.0955559461652444,
+      "train_grad_norm_max": 50.09711837768555,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 4.470909084353827,
+      "val_bleu": 1.9318158493930158,
+      "epoch_time": 12.324448687955737,
+      "peak_vram_mb": 1116.994140625,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "eine gruppe von menschen in einem .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd , der auf einem .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau in einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und mit einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und einem blauen oberteil und",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer sitzen auf einem tisch .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd , der auf einem .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 11,
+      "train_loss": 4.519125478891394,
+      "train_grad_norm_mean": 0.9729784879390364,
+      "train_grad_norm_max": 6.634679794311523,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 4.439497568856298,
+      "val_bleu": 1.5638628303438569,
+      "epoch_time": 12.356702145887539,
+      "peak_vram_mb": 1116.994140625,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "eine gruppe von menschen , die in einem , die - shirts , die - shirts , die - shirts , die - shirts , die - shirts , die - shirts , die - shirts , die - shirts , die - shirts , die - shirts , die - shirts , die - shirts , die - shirts , die -",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd steht auf einem .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau in einem blauen hemd und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem blauen kleid und einem",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in einem .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 12,
+      "train_loss": 4.480678708434075,
+      "train_grad_norm_mean": 0.9694853765061249,
+      "train_grad_norm_max": 10.270242691040039,
+      "train_lr": 0.004419999999999986,
+      "train_n_steps": 227,
+      "val_loss": 4.409867600027439,
+      "val_bleu": 1.959520311691762,
+      "epoch_time": 12.20238493802026,
+      "peak_vram_mb": 1116.994140625,
+      "trainable_params": 3706826,
+      "samples": [
+        {
+          "hyp": "eine gruppe von menschen in einem .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd steht auf einem .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans und jeans",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer spielen auf einem .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem blauen hemd und einem",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# B5 — full-parameter fine-tuning with masked mean pooling (vs B4's [CLS])
+# Identical to B4 except `pooling`, so the pair isolates the aggregation choice.
+exp_name: B5_mean
+seed: 42
+kind: bert
+
+# data
+model_name: google-bert/bert-base-uncased
+dataset_name: stanfordnlp/sst2
+max_length: 128
+batch_size: 32
+eval_batch_size: 128
+max_train_samples: null
+max_val_samples: null
+
+# optimisation
+epochs: 3
+lr: 2.0e-5
+head_lr: 1.0e-3
+weight_decay: 0.01
+warmup_ratio: 0.06
+grad_clip: 1.0
+amp: true
+amp_dtype: bf16
+log_every: 200
+
+# model / ablation
+pooling: mean
+random_init: false
+handwritten_embeddings: true
+freeze: all
+last_k_layers: 2
+head_dropout: 0.1
+head_hidden_dim: null
+notes: "full fine-tuning, attention-masked mean pooling"

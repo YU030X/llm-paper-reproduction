@@ -1,0 +1,14 @@
+# Ablation 2 — rank sweep at a *fixed* scaling alpha/r = 2 (paper convention).
+# Isolates capacity from the effective learning-rate multiplier.
+group: rank
+description: "r in {2,4,8,16,32} with alpha = 2r (scaling held at 2.0)"
+
+experiments:
+  - {name: rank_r2,  model: {mode: lora, placement: qv, r: 2,  alpha: 4,  scaling_note: "alpha/r=2"}}
+  - {name: rank_r4,  model: {mode: lora, placement: qv, r: 4,  alpha: 8,  scaling_note: "alpha/r=2"}}
+  - {name: rank_r8,  model: {mode: lora, placement: qv, r: 8,  alpha: 16, scaling_note: "alpha/r=2"}}
+  - {name: rank_r16, model: {mode: lora, placement: qv, r: 16, alpha: 32, scaling_note: "alpha/r=2"}}
+  - {name: rank_r32, model: {mode: lora, placement: qv, r: 32, alpha: 64, scaling_note: "alpha/r=2"}}
+
+train:
+  epochs: 3

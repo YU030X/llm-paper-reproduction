@@ -1,0 +1,13 @@
+# Ablation 5 — scaling alpha/r, with rank pinned at r=8.
+# alpha is what changes, so any difference is attributable to the effective scale.
+group: scaling
+description: "alpha/r in {0.5, 1, 2, 4} at r=8"
+
+experiments:
+  - {name: scaling_0p5, model: {mode: lora, placement: qv, r: 8, alpha: 4,  scaling_note: "alpha/r=0.5"}}
+  - {name: scaling_1,   model: {mode: lora, placement: qv, r: 8, alpha: 8,  scaling_note: "alpha/r=1"}}
+  - {name: scaling_2,   model: {mode: lora, placement: qv, r: 8, alpha: 16, scaling_note: "alpha/r=2"}}
+  - {name: scaling_4,   model: {mode: lora, placement: qv, r: 8, alpha: 32, scaling_note: "alpha/r=4"}}
+
+train:
+  epochs: 3

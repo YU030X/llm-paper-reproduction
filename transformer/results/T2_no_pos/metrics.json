@@ -1,0 +1,789 @@
+{
+  "summary": {
+    "exp_name": "T2_no_pos",
+    "config": {
+      "exp_name": "T2_no_pos",
+      "seed": 42,
+      "device": "cuda",
+      "batch_size": 128,
+      "min_freq": 2,
+      "max_vocab": null,
+      "max_len": 100,
+      "train_subset": null,
+      "val_subset": null,
+      "epochs": 12,
+      "base_lr": 1.0,
+      "warmup_steps": 400,
+      "lr_schedule": "noam",
+      "label_smoothing": 0.1,
+      "grad_clip": 1.0,
+      "log_every": 100,
+      "max_decode_len": 64,
+      "eval_shuffled_src": true,
+      "arch": {
+        "d_model": 128,
+        "n_heads": 4,
+        "n_layers": 2,
+        "d_ff": 512,
+        "dropout": 0.1,
+        "max_len": 512,
+        "use_scale": true,
+        "use_pos_encoding": false,
+        "use_residual": true
+      }
+    },
+    "resolved_arch": {
+      "d_model": 128,
+      "n_heads": 4,
+      "n_layers": 2,
+      "d_ff": 512,
+      "dropout": 0.1,
+      "max_len": 512,
+      "use_scale": true,
+      "use_pos_encoding": false,
+      "use_residual": true,
+      "src_vocab_size": 5898,
+      "tgt_vocab_size": 7882,
+      "pad_idx": 0
+    },
+    "data": {
+      "train_size": 29000,
+      "val_size": 1014,
+      "src_vocab_size": 5898,
+      "tgt_vocab_size": 7882
+    },
+    "trainable_params": 3706826,
+    "device": "cuda",
+    "gpu_name": "BW",
+    "total_time_sec": 147.9822189840488,
+    "epoch_time_mean": 12.331851582004068,
+    "peak_vram_mb": 1116.443359375,
+    "best_val_bleu": 28.60974462011217,
+    "best_val_bleu_shuffled_src": 28.60974462011217,
+    "best_epoch": 12,
+    "final_val_loss": 2.9279410697801977,
+    "final_train_loss": 2.296927242243226
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 5.725400660217194,
+      "train_grad_norm_mean": 0.8973008302339899,
+      "train_grad_norm_max": 1.4641417264938354,
+      "train_lr": 0.0012595339539885379,
+      "train_n_steps": 227,
+      "val_loss": 3.9644049221815263,
+      "val_bleu": 11.726352377960112,
+      "epoch_time": 11.203253471059725,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 11.726352377960112,
+      "val_loss_shuffled_src": 3.964404953880648,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe von männern steht auf einem großen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem roten hemd fährt auf einem tisch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau sitzt auf einem tisch .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in einem blauen tag auf einem großen großen großen großen großen großen .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem roten hemd sitzt auf einem roten .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe von männern steht auf einem großen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann in einem roten hemd fährt auf einem tisch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau sitzt auf einem tisch .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in einem blauen tag auf einem großen großen großen großen großen großen .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann in einem roten hemd sitzt auf einem roten .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 2,
+      "train_loss": 3.7378102771110595,
+      "train_grad_norm_mean": 0.8013451800472411,
+      "train_grad_norm_max": 1.1304198503494263,
+      "train_lr": 0.0036614069220905175,
+      "train_n_steps": 227,
+      "val_loss": 3.3835326877864063,
+      "val_bleu": 18.650244707174924,
+      "epoch_time": 10.599624793045223,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 18.650244707174924,
+      "val_loss_shuffled_src": 3.383532628979303,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe von männern männern männern , die auf einem lkw .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem raum .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau sitzt auf einer und hört den schultern .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer ziehen einen blauen über ein seil .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einem roten hut sitzt in einem boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe von männern männern männern , die auf einem lkw .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem raum .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau sitzt auf einer und hört den schultern .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer ziehen einen blauen über ein seil .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einem roten hut sitzt in einem boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "train_loss": 3.2751805430652206,
+      "train_grad_norm_mean": 0.6797192041569344,
+      "train_grad_norm_max": 0.8731843829154968,
+      "train_lr": 0.003727534321733241,
+      "train_n_steps": 227,
+      "val_loss": 3.1411485335425993,
+      "val_bleu": 23.240751407946473,
+      "epoch_time": 10.526885838015005,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 23.240751407946473,
+      "val_loss_shuffled_src": 3.141148534335921,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe von männern steht auf einem lkw .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einem sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein junge mit kopfhörern sitzt auf den schultern .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen trikots , die in einer hütte über einen see .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit brille sitzt in einem roten boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe von männern steht auf einem lkw .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einem sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "ein junge mit kopfhörern sitzt auf den schultern .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen trikots , die in einer hütte über einen see .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit brille sitzt in einem roten boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 4,
+      "train_loss": 3.001002615580749,
+      "train_grad_norm_mean": 0.6315912725116712,
+      "train_grad_norm_max": 0.8146247267723083,
+      "train_lr": 0.0031428704834167904,
+      "train_n_steps": 227,
+      "val_loss": 3.0200794666931694,
+      "val_bleu": 24.41553817447701,
+      "epoch_time": 17.801197675988078,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 24.41553817447701,
+      "val_loss_shuffled_src": 3.0200794055229796,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe männer ist auf einem lkw und eine gruppe von männern an .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft auf einem grünen sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer klettern über eine hütte in einer blauen .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einer roten jacke sitzt auf einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe männer ist auf einem lkw und eine gruppe von männern an .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft auf einem grünen sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer klettern über eine hütte in einer blauen .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einer roten jacke sitzt auf einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.8224778132847526,
+      "train_grad_norm_mean": 0.6199862395089103,
+      "train_grad_norm_max": 0.8342984318733215,
+      "train_lr": 0.0027691228551296183,
+      "train_n_steps": 227,
+      "val_loss": 2.9731915113904837,
+      "val_bleu": 26.18407674176663,
+      "epoch_time": 10.080441526835784,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 26.18407674176663,
+      "val_loss_shuffled_src": 2.9731914815143146,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe von männern geht auf einen lkw und trägt dabei eine .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einem sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer fischen über einen see .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einer roten sitzt in einem boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe von männern geht auf einen lkw und trägt dabei eine .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einem sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer fischen über einen see .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einer roten sitzt in einem boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.694673625638602,
+      "train_grad_norm_mean": 0.6187538515103546,
+      "train_grad_norm_max": 0.7874946594238281,
+      "train_lr": 0.0025035915323174647,
+      "train_n_steps": 227,
+      "val_loss": 2.922852816742078,
+      "val_bleu": 26.984117753461273,
+      "epoch_time": 10.171207740204409,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 26.984117753461273,
+      "val_loss_shuffled_src": 2.9228528451328786,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe von männern geht auf einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einem sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörer auf den schultern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen oberteilen fischen auf einem gewässer , die in einer hütte über ein eis eines .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe von männern geht auf einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einem sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörer auf den schultern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen oberteilen fischen auf einem gewässer , die in einer hütte über ein eis eines .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 7,
+      "train_loss": 2.5944568072789465,
+      "train_grad_norm_mean": 0.6128589203704297,
+      "train_grad_norm_max": 0.824389636516571,
+      "train_lr": 0.002302361691100412,
+      "train_n_steps": 227,
+      "val_loss": 2.9193391418794614,
+      "val_bleu": 27.15408246059084,
+      "epoch_time": 9.915960899088532,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 27.15408246059084,
+      "val_loss_shuffled_src": 2.9193392006865646,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe von männern lädt auf einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem raum auf einem grünen couch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen auf einem see .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit glatzenansatz sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe von männern lädt auf einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem raum auf einem grünen couch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen auf einem see .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit glatzenansatz sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 8,
+      "train_loss": 2.5119166589052084,
+      "train_grad_norm_mean": 0.6183583156127762,
+      "train_grad_norm_max": 0.7937986254692078,
+      "train_lr": 0.0021430347937517256,
+      "train_n_steps": 227,
+      "val_loss": 2.91007812854463,
+      "val_bleu": 27.620855815267483,
+      "epoch_time": 10.231342831859365,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 27.620855815267483,
+      "val_loss_shuffled_src": 2.91007812854463,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe männer lädt einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einem sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer ziehen eine hütte auf einem blauen see über einem see .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einer sitzt in einer roten schwimmweste auf einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe männer lädt einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einem sofa .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer ziehen eine hütte auf einem blauen see über einem see .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einer sitzt in einer roten schwimmweste auf einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 9,
+      "train_loss": 2.442422523048491,
+      "train_grad_norm_mean": 0.6247525409454816,
+      "train_grad_norm_max": 0.816712498664856,
+      "train_lr": 0.0020128172572753357,
+      "train_n_steps": 227,
+      "val_loss": 2.906405535723256,
+      "val_bleu": 28.148751798283264,
+      "epoch_time": 10.206059762043878,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 28.148751798283264,
+      "val_loss_shuffled_src": 2.906405535723256,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe männer lädt einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen zimmer auf einer couch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen umhängen fahren auf einem see über eine .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einer roten treppe sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe männer lädt einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen zimmer auf einer couch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen umhängen fahren auf einem see über eine .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit einer roten treppe sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 10,
+      "train_loss": 2.388726247352255,
+      "train_grad_norm_mean": 0.6222439515958273,
+      "train_grad_norm_max": 0.8499116897583008,
+      "train_lr": 0.0019037959792511394,
+      "train_n_steps": 227,
+      "val_loss": 2.902961207296996,
+      "val_bleu": 28.242188417051334,
+      "epoch_time": 9.93722056900151,
+      "peak_vram_mb": 1116.255859375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 28.242188417051334,
+      "val_loss_shuffled_src": 2.9029611471395578,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe von männern lädt auf einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einer couch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen gewändern fischen auf einem see , die .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit glatzenansatz sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe von männern lädt auf einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einer couch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen gewändern fischen auf einem see , die .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit glatzenansatz sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 11,
+      "train_loss": 2.3408497491978295,
+      "train_grad_norm_mean": 0.6311953004761415,
+      "train_grad_norm_max": 0.8192026615142822,
+      "train_lr": 0.0018107772923331897,
+      "train_n_steps": 227,
+      "val_loss": 2.9126629754125544,
+      "val_bleu": 28.05957764090995,
+      "epoch_time": 10.015350796980783,
+      "peak_vram_mb": 1116.443359375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 28.05957764090995,
+      "val_loss_shuffled_src": 2.9126629754125544,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe männer lädt zuckerwatte .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft auf einem grünen sofa in einem raum .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen oben auf einem eis bei einer hütte .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit glatze und einer roten schwimmweste sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe männer lädt zuckerwatte .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft auf einem grünen sofa in einem raum .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern eines jungen .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen oben auf einem eis bei einer hütte .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit glatze und einer roten schwimmweste sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    },
+    {
+      "epoch": 12,
+      "train_loss": 2.296927242243226,
+      "train_grad_norm_mean": 0.6438097473283171,
+      "train_grad_norm_max": 0.8498471975326538,
+      "train_lr": 0.001730191731863809,
+      "train_n_steps": 227,
+      "val_loss": 2.9279410697801977,
+      "val_bleu": 28.60974462011217,
+      "epoch_time": 10.02732869493775,
+      "peak_vram_mb": 1116.443359375,
+      "trainable_params": 3706826,
+      "val_bleu_shuffled_src": 28.60974462011217,
+      "val_loss_shuffled_src": 2.927941186786753,
+      "val_bleu_order_drop": 0.0,
+      "samples_shuffled_src": [
+        {
+          "hyp": "eine gruppe von männern lädt auf einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einer couch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern einer frau .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen auf einem eis bei einer hütte , die von .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit glatzenansatz sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ],
+      "samples": [
+        {
+          "hyp": "eine gruppe von männern lädt auf einen lastwagen .",
+          "ref": "eine gruppe von männern lädt auf einen lastwagen"
+        },
+        {
+          "hyp": "ein mann schläft in einem grünen raum auf einer couch .",
+          "ref": "ein mann schläft in einem grünen raum auf einem sofa ."
+        },
+        {
+          "hyp": "eine frau mit kopfhörern sitzt auf den schultern einer frau .",
+          "ref": "ein junge mit kopfhörern sitzt auf den schultern einer frau ."
+        },
+        {
+          "hyp": "zwei männer in blauen auf einem eis bei einer hütte , die von .",
+          "ref": "zwei männer bauen eine blaue auf einem see auf"
+        },
+        {
+          "hyp": "ein mann mit glatzenansatz sitzt in einem kleinen boot .",
+          "ref": "ein mann mit beginnender glatze , der eine rote rettungsweste trägt , sitzt in einem kleinen boot ."
+        }
+      ]
+    }
+  ]
+}

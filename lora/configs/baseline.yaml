@@ -1,0 +1,26 @@
+# Baseline comparison: Frozen / Full FT / LoRA(Q+V, r=8)
+# 3 adaptation modes x the same SST-2 setup, so accuracy, VRAM and time are comparable.
+group: baseline
+description: "Frozen head vs full fine-tuning vs LoRA on Q+V"
+
+# model keys are forwarded verbatim to src.model.build_model
+experiments:
+  - name: baseline_frozen
+    model:
+      mode: frozen
+
+  - name: baseline_full_ft
+    model:
+      mode: full_ft
+      lr: 0.00002        # full FT needs a much smaller LR than LoRA
+
+  - name: baseline_lora_qv_r8
+    model:
+      mode: lora
+      placement: qv
+      r: 8
+      alpha: 16
+      init_mode: b_zero
+
+train:
+  epochs: 3

@@ -1,0 +1,149 @@
+{
+  "mode": "lora",
+  "placement": "qv",
+  "r": 8,
+  "alpha": 16.0,
+  "scaling": 2.0,
+  "init_mode": "a_zero",
+  "n_injected": 24,
+  "params": {
+    "total": 109778690,
+    "trainable": 296450,
+    "lora": 294912,
+    "frozen": 109482240,
+    "lora_ratio": 0.002686423020715587,
+    "trainable_ratio": 0.0027004330257539054,
+    "lora_vs_trainable_ratio": 0.9948119413054478
+  },
+  "train_config": {
+    "epochs": 3,
+    "lr": 0.0002,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "grad_clip": 1.0,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_length": 128,
+    "seed": 42,
+    "scheduler": "linear",
+    "log_every": 200,
+    "grad_log_steps": 5,
+    "max_train_samples": null,
+    "max_eval_samples": null
+  },
+  "best_epoch": 2,
+  "best_val": {
+    "accuracy": 0.8967889908256881,
+    "macro_f1": 0.8967232530596132,
+    "f1_negative": 0.8941176470588236,
+    "f1_positive": 0.8993288590604027,
+    "n_samples": 436,
+    "loss": 0.2754158100911549
+  },
+  "test": {
+    "accuracy": 0.9243119266055045,
+    "macro_f1": 0.924292411877062,
+    "f1_negative": 0.9230769230769231,
+    "f1_positive": 0.9255079006772009,
+    "n_samples": 436,
+    "loss": 0.2071451097726822
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3015665217322649,
+      "train_accuracy": 0.8665162066251911,
+      "val_loss": 0.2814411318727902,
+      "val_accuracy": 0.8944954128440367,
+      "val_macro_f1": 0.8943865192206424,
+      "lr": 0.0001418224692605693,
+      "epoch_sec": 108.89358292892575
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.19534457207849856,
+      "train_accuracy": 0.9253144070439057,
+      "val_loss": 0.2754158100911549,
+      "val_accuracy": 0.8967889908256881,
+      "val_macro_f1": 0.8967232530596132,
+      "lr": 7.091123463028466e-05,
+      "epoch_sec": 109.06270785117522
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1638312884290081,
+      "train_accuracy": 0.9392121635065108,
+      "val_loss": 0.31285788651023594,
+      "val_accuracy": 0.8967889908256881,
+      "val_macro_f1": 0.8965926160170765,
+      "lr": 0.0,
+      "epoch_sec": 109.16269044484943
+    }
+  ],
+  "grad_log": [
+    {
+      "epoch": 1,
+      "step": 0,
+      "loss": 0.6636686325073242,
+      "grad_norm_total": 3.3541988220315817,
+      "grad_norm_A": 0.5342059107751955,
+      "grad_norm_B": 0.0,
+      "grad_norm_head": 3.3113854778039498,
+      "A_is_zero": false,
+      "B_is_zero": true
+    },
+    {
+      "epoch": 1,
+      "step": 1,
+      "loss": 0.6954428553581238,
+      "grad_norm_total": 2.9711546539678904,
+      "grad_norm_A": 0.8378573481705888,
+      "grad_norm_B": 8.597096512248745e-06,
+      "grad_norm_head": 2.8505710027707942,
+      "A_is_zero": false,
+      "B_is_zero": false
+    },
+    {
+      "epoch": 1,
+      "step": 2,
+      "loss": 0.7111824750900269,
+      "grad_norm_total": 1.6879642462126916,
+      "grad_norm_A": 0.6523803762936956,
+      "grad_norm_B": 1.4763086987472456e-05,
+      "grad_norm_head": 1.5567990046570968,
+      "A_is_zero": false,
+      "B_is_zero": false
+    },
+    {
+      "epoch": 1,
+      "step": 3,
+      "loss": 0.6769161224365234,
+      "grad_norm_total": 3.5328648172764012,
+      "grad_norm_A": 0.6646966635692136,
+      "grad_norm_B": 3.292648882532891e-05,
+      "grad_norm_head": 3.469771197284516,
+      "A_is_zero": false,
+      "B_is_zero": false
+    },
+    {
+      "epoch": 1,
+      "step": 4,
+      "loss": 0.6966928243637085,
+      "grad_norm_total": 3.047557880640206,
+      "grad_norm_A": 0.6544577029939741,
+      "grad_norm_B": 5.178867691618124e-05,
+      "grad_norm_head": 2.9764566430845263,
+      "A_is_zero": false,
+      "B_is_zero": false
+    }
+  ],
+  "train_time_sec": 327.39193365816027,
+  "peak_vram_mb": 1609.2216796875,
+  "total_steps": 6315,
+  "device": "cuda",
+  "adapter_kb": 1168.7685546875,
+  "adapter_path": "/public/home/yu030x/fuxian/03-lora/results/init_a_zero/adapter.pt",
+  "experiment": "init_a_zero",
+  "group": "init",
+  "preset": null
+}

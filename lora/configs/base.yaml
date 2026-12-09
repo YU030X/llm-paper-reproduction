@@ -1,0 +1,22 @@
+# Shared defaults for every LoRA experiment run.
+# Values here are merged under each experiment's own `train:` block.
+data:
+  max_length: 128
+  batch_size: 32
+  eval_batch_size: 64
+  num_workers: 0
+
+train:
+  epochs: 3
+  lr: 0.0002
+  weight_decay: 0.01
+  warmup_ratio: 0.06
+  grad_clip: 1.0
+  scheduler: linear
+  log_every: 200
+  grad_log_steps: 2
+
+eval:
+  splits: [validation, test]
+
+seeds: [42]

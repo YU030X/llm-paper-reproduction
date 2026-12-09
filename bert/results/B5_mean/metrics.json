@@ -1,0 +1,47 @@
+{
+  "exp_name": "B5_mean",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.233928,
+      "train_accuracy": 0.904334,
+      "lr_start": 0.0,
+      "lr_end": 1.4e-05,
+      "epoch_time_s": 163.764743,
+      "val_accuracy": 0.91055,
+      "val_macro_f1": 0.910279,
+      "val_loss": 0.223312,
+      "val_pred_pos_rate": 0.545872,
+      "val_eval_time_s": 0.546637,
+      "val_n_samples": 872.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.112667,
+      "train_accuracy": 0.963489,
+      "lr_start": 1.4e-05,
+      "lr_end": 7e-06,
+      "epoch_time_s": 162.871836,
+      "val_accuracy": 0.925459,
+      "val_macro_f1": 0.925376,
+      "val_loss": 0.264818,
+      "val_pred_pos_rate": 0.524083,
+      "val_eval_time_s": 0.556572,
+      "val_n_samples": 872.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.069783,
+      "train_accuracy": 0.978901,
+      "lr_start": 7e-06,
+      "lr_end": 0.0,
+      "epoch_time_s": 162.76688,
+      "val_accuracy": 0.927752,
+      "val_macro_f1": 0.927702,
+      "val_loss": 0.295698,
+      "val_pred_pos_rate": 0.517202,
+      "val_eval_time_s": 0.549971,
+      "val_n_samples": 872.0
+    }
+  ]
+}

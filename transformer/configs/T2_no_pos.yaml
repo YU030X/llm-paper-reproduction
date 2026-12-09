@@ -1,0 +1,31 @@
+# T2 — remove positional encoding (use_pos_encoding=False)
+# Also logs the word-order sensitivity metric (BLEU on word-shuffled source sentences).
+exp_name: T2_no_pos
+seed: 42
+device: cuda
+
+batch_size: 128
+min_freq: 2
+max_len: 100
+
+epochs: 12
+base_lr: 1.0
+warmup_steps: 400
+lr_schedule: noam
+label_smoothing: 0.1
+grad_clip: 1.0
+log_every: 100
+
+max_decode_len: 64
+eval_shuffled_src: true
+
+arch:
+  d_model: 128
+  n_heads: 4
+  n_layers: 2
+  d_ff: 512
+  dropout: 0.1
+  max_len: 512
+  use_scale: true
+  use_pos_encoding: false
+  use_residual: true

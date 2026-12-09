@@ -1,0 +1,149 @@
+{
+  "mode": "lora",
+  "placement": "qv",
+  "r": 8,
+  "alpha": 16.0,
+  "scaling": 2.0,
+  "init_mode": "both_random",
+  "n_injected": 24,
+  "params": {
+    "total": 109778690,
+    "trainable": 296450,
+    "lora": 294912,
+    "frozen": 109482240,
+    "lora_ratio": 0.002686423020715587,
+    "trainable_ratio": 0.0027004330257539054,
+    "lora_vs_trainable_ratio": 0.9948119413054478
+  },
+  "train_config": {
+    "epochs": 3,
+    "lr": 0.0002,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.06,
+    "grad_clip": 1.0,
+    "batch_size": 32,
+    "eval_batch_size": 64,
+    "max_length": 128,
+    "seed": 42,
+    "scheduler": "linear",
+    "log_every": 200,
+    "grad_log_steps": 5,
+    "max_train_samples": null,
+    "max_eval_samples": null
+  },
+  "best_epoch": 1,
+  "best_val": {
+    "accuracy": 0.9059633027522935,
+    "macro_f1": 0.9059390571805922,
+    "f1_negative": 0.9044289044289044,
+    "f1_positive": 0.90744920993228,
+    "n_samples": 436,
+    "loss": 0.23132380843162537
+  },
+  "test": {
+    "accuracy": 0.9128440366972477,
+    "macro_f1": 0.9127779649595686,
+    "f1_negative": 0.910377358490566,
+    "f1_positive": 0.9151785714285714,
+    "n_samples": 436,
+    "loss": 0.2227914524929864
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3423131792374716,
+      "train_accuracy": 0.8398491440110469,
+      "val_loss": 0.23132380843162537,
+      "val_accuracy": 0.9059633027522935,
+      "val_macro_f1": 0.9059390571805922,
+      "lr": 0.0001418224692605693,
+      "epoch_sec": 109.19993109302595
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.22168229702868966,
+      "train_accuracy": 0.9129311496829946,
+      "val_loss": 0.27005562611988615,
+      "val_accuracy": 0.8944954128440367,
+      "val_macro_f1": 0.8944754288119541,
+      "lr": 7.091123463028466e-05,
+      "epoch_sec": 109.26436918810941
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.1866675614018763,
+      "train_accuracy": 0.9285512776730167,
+      "val_loss": 0.2901495705757822,
+      "val_accuracy": 0.8990825688073395,
+      "val_macro_f1": 0.8990294532516474,
+      "lr": 0.0,
+      "epoch_sec": 111.89943831809796
+    }
+  ],
+  "grad_log": [
+    {
+      "epoch": 1,
+      "step": 0,
+      "loss": 0.6903826594352722,
+      "grad_norm_total": 1.3483520559844677,
+      "grad_norm_A": 0.741653288868799,
+      "grad_norm_B": 0.08408265770563605,
+      "grad_norm_head": 1.1229130744010383,
+      "A_is_zero": false,
+      "B_is_zero": false
+    },
+    {
+      "epoch": 1,
+      "step": 1,
+      "loss": 0.7145788669586182,
+      "grad_norm_total": 2.2918511778349577,
+      "grad_norm_A": 0.8612216195120004,
+      "grad_norm_B": 0.09657492070784134,
+      "grad_norm_head": 2.121686222823461,
+      "A_is_zero": false,
+      "B_is_zero": false
+    },
+    {
+      "epoch": 1,
+      "step": 2,
+      "loss": 0.7345238924026489,
+      "grad_norm_total": 4.844113392556819,
+      "grad_norm_A": 1.0079302748997108,
+      "grad_norm_B": 0.11417475090504609,
+      "grad_norm_head": 4.736715660364753,
+      "A_is_zero": false,
+      "B_is_zero": false
+    },
+    {
+      "epoch": 1,
+      "step": 3,
+      "loss": 0.7006058692932129,
+      "grad_norm_total": 1.5142302946615724,
+      "grad_norm_A": 0.7791558978610531,
+      "grad_norm_B": 0.07772326586694409,
+      "grad_norm_head": 1.2960588590192132,
+      "A_is_zero": false,
+      "B_is_zero": false
+    },
+    {
+      "epoch": 1,
+      "step": 4,
+      "loss": 0.7118968963623047,
+      "grad_norm_total": 1.9046997340220122,
+      "grad_norm_A": 0.8835261866798562,
+      "grad_norm_B": 0.0870970524350732,
+      "grad_norm_head": 1.685134017724287,
+      "A_is_zero": false,
+      "B_is_zero": false
+    }
+  ],
+  "train_time_sec": 330.49831509799697,
+  "peak_vram_mb": 1609.2216796875,
+  "total_steps": 6315,
+  "device": "cuda",
+  "adapter_kb": 1168.7685546875,
+  "adapter_path": "/public/home/yu030x/fuxian/03-lora/results/init_both_random/adapter.pt",
+  "experiment": "init_both_random",
+  "group": "init",
+  "preset": null
+}

@@ -1,0 +1,40 @@
+# Ablation 3 — injection placement, in two strictly separated blocks.
+#
+# Block A (`placement`): the literal "which module" question, rank pinned at r=8.
+#   Budgets differ wildly here, so this block confounds placement with capacity.
+#
+# Block B (`placement_matched`): the control we draw conclusions from. Each row is
+#   tuned so the LoRA parameter count lands near the qv@r=8 reference
+#   (294,912 params). Integer ranks cannot hit it exactly, so `budget_pct` records
+#   the actual deviation and the summary table prints it next to the score.
+#
+# Arithmetic (BERT-base: hidden=768, intermediate=3072, 12 layers):
+#   attention projection (Q/K/V/O):  2 * r * 768            = 1536r  per layer
+#   MLP (3072<->768 twice)        :  2 * r * (3072+768)      = 7680r  per layer
+#   ALL (4 attention + 2 MLP)     :  1536*4*r + 7680r        = 13824r per layer
+#   reference target              :  294912 / 12             = 24576  per layer
+group: placement
+description: "Q / V / Q+V / QKVO / MLP / All, plus a matched-parameter-budget control"
+
+experiments: []
+
+presets:
+  placement:
+    fixed_rank: 8
+    experiments:
+      - {name: place_q_r8,    model: {mode: lora, placement: q,    r: 8, alpha: 16}}
+      - {name: place_v_r8,    model: {mode: lora, placement: v,    r: 8, alpha: 16}}
+      - {name: place_qv_r8,   model: {mode: lora, placement: qv,   r: 8, alpha: 16}}
+      - {name: place_qkvo_r8, model: {mode: lora, placement: qkvo, r: 8, alpha: 16}}
+      - {name: place_mlp_r8,  model: {mode: lora, placement: mlp,  r: 8, alpha: 16}}
+      - {name: place_all_r8,  model: {mode: lora, placement: all,  r: 8, alpha: 16}}
+
+  # target budget = qv @ r=8 = 294,912 LoRA params
+  placement_matched:
+    target_budget: 294912
+    experiments:
+      - {name: matched_qv_r8,   model: {mode: lora, placement: qv,   r: 8, alpha: 16}, budget_pct: 100.0}
+      - {name: matched_qkvo_r4, model: {mode: lora, placement: qkvo, r: 4, alpha: 8},  budget_pct: 100.0}
+      - {name: matched_q_r16,   model: {mode: lora, placement: q,    r: 16, alpha: 32}, budget_pct: 100.0}
+      - {name: matched_mlp_r3,  model: {mode: lora, placement: mlp,  r: 3, alpha: 6},  budget_pct: 93.8}
+      - {name: matched_all_r2,  model: {mode: lora, placement: all,  r: 2, alpha: 4},  budget_pct: 112.5}

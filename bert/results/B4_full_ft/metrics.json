@@ -1,0 +1,47 @@
+{
+  "exp_name": "B4_full_ft",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.23189,
+      "train_accuracy": 0.905195,
+      "lr_start": 0.0,
+      "lr_end": 1.4e-05,
+      "epoch_time_s": 163.512046,
+      "val_accuracy": 0.904817,
+      "val_macro_f1": 0.904251,
+      "val_loss": 0.254334,
+      "val_pred_pos_rate": 0.567661,
+      "val_eval_time_s": 0.544425,
+      "val_n_samples": 872.0
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.111885,
+      "train_accuracy": 0.964053,
+      "lr_start": 1.4e-05,
+      "lr_end": 7e-06,
+      "epoch_time_s": 162.868398,
+      "val_accuracy": 0.930046,
+      "val_macro_f1": 0.930013,
+      "val_loss": 0.284442,
+      "val_pred_pos_rate": 0.512615,
+      "val_eval_time_s": 0.538831,
+      "val_n_samples": 872.0
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.069592,
+      "train_accuracy": 0.979643,
+      "lr_start": 7e-06,
+      "lr_end": 0.0,
+      "epoch_time_s": 163.470331,
+      "val_accuracy": 0.932339,
+      "val_macro_f1": 0.9323,
+      "val_loss": 0.311345,
+      "val_pred_pos_rate": 0.514908,
+      "val_eval_time_s": 0.547018,
+      "val_n_samples": 872.0
+    }
+  ]
+}
