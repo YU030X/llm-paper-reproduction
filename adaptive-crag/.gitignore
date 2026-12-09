@@ -1,0 +1,35 @@
+# Secrets & credentials
+.env
+.env.*
+!.env.example
+*.pem
+
+# Python / virtualenv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Built index artifacts (regenerate with experiments/build_kb_index.py)
+data/kb_index/
+**/results/_smoke/
+**/figures/_smoke/
+
+# Model weights & caches
+**/*.pt
+**/*.pth
+**/*.bin
+**/*.safetensors
+**/*.ckpt
+**/*.onnx
+.cache/
+
+# Logs & OS cruft
+*.log
+.DS_Store
+Thumbs.db
+desktop.ini

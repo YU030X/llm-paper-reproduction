@@ -1,0 +1,31 @@
+# 实验矩阵：E0~E6 对照 / A1~A6 消融 / 压力测试
+# 所有条目都由 src/pipeline.py:resolve_capabilities 解析成 Capabilities 布尔位
+
+compare:                       # 对照组（同一数据集、同一模型、同一 top_k）
+  - {id: E0, mode: E0, note: "LLM 无检索直出"}
+  - {id: E1, mode: E1, note: "Vanilla RAG"}
+  - {id: E2, mode: E2, note: "RAG + Reranker"}
+  - {id: E3, mode: E3, note: "Self-RAG 风格（Retrieve/IsRel/IsSup/IsUse）"}
+  - {id: E4, mode: E4, note: "CRAG 风格（三态门控 + 提炼 + 补充检索）"}
+  - {id: E5, mode: E5, note: "Self-RAG + CRAG 联合"}
+  - {id: E6, mode: E6, note: "E5 + 显式拒答收紧"}
+
+ablation:                      # 消融组（基线 E5；A6 基线 E6）
+  - {id: A1, mode: E5, ablation: A1, removes: "自适应检索 Retrieve"}
+  - {id: A2, mode: E5, ablation: A2, removes: "三态门控（保留重排）"}
+  - {id: A3, mode: E5, ablation: A3, removes: "知识提炼 Decompose-then-Recompose"}
+  - {id: A4, mode: E5, ablation: A4, removes: "补充（二次）检索"}
+  - {id: A5, mode: E5, ablation: A5, removes: "证据支持验证 IsSup"}
+  - {id: A6, mode: E6, ablation: A6, removes: "拒答机制"}
+
+stress:                        # 检索质量压力测试：固定 10 条证据槽位
+  modes: [E1, E3, E4, E5, E6]
+  pool_docs: 10
+  ratio_levels: [1.0, 0.8, 0.6, 0.4, 0.2, 0.0]
+  seed: 0
+  note: "槽位单位为切片（passage）；本地知识库仅 8 篇文档，按文档计数凑不满 10 个槽位"
+
+datasets:
+  quick: eval_50
+  full: eval_200
+  dev: dev_20        # 仅用于阈值校准，严禁用于报告指标

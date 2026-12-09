@@ -1,0 +1,81 @@
+{
+  "calibrated_on": "dev_20.jsonl",
+  "dev_size": 20,
+  "method": "分离中点定 tau_low + 可回答分位数定 tau_high（网格 F1 最优解仅作对照）",
+  "thresholds": {
+    "tau_high": 0.5497,
+    "tau_low": 0.0767
+  },
+  "calibration": {
+    "tau_low": 0.0767,
+    "tau_high": 0.5497,
+    "max_unanswerable_top": 0.0233,
+    "lowest_answerable_top": 0.0126,
+    "lowest_answerable_top_above_negatives": 0.1302,
+    "answerable_tops_above_tau_low": [
+      0.1302,
+      0.335,
+      0.3878,
+      0.5398,
+      0.5597,
+      0.715,
+      0.7617,
+      0.7697,
+      0.8319,
+      0.936,
+      0.9409,
+      0.9412,
+      0.9532,
+      0.9604,
+      0.9641
+    ],
+    "quantile": 0.25
+  },
+  "dev_state_distribution": {
+    "Correct": 11,
+    "Ambiguous": 4,
+    "Incorrect": 5
+  },
+  "dev_state_members": {
+    "Correct": [
+      "dev-001",
+      "dev-002",
+      "dev-003",
+      "dev-005",
+      "dev-006",
+      "dev-008",
+      "dev-010",
+      "dev-011",
+      "dev-015",
+      "dev-016",
+      "dev-017"
+    ],
+    "Ambiguous": [
+      "dev-004",
+      "dev-007",
+      "dev-012",
+      "dev-014"
+    ],
+    "Incorrect": [
+      "dev-009",
+      "dev-013",
+      "dev-018",
+      "dev-019",
+      "dev-020"
+    ]
+  },
+  "dev_answer_decision_accuracy": 0.9,
+  "grid_search_reference": {
+    "tau_high": 0.2,
+    "tau_low": 0.05,
+    "macro_f1": 0.9688,
+    "f1_answerable_correct": 0.9375,
+    "f1_unanswerable_incorrect": 1.0,
+    "tp": 15,
+    "fp": 0,
+    "fn": 2,
+    "tn": 3
+  },
+  "corpus_sha256": "",
+  "note": "开发集仅 3 条不可回答样本，纯 F1 网格会退化到 tau_high≈tau_low；因此以分位数法确定工作点。"
+}
